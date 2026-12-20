@@ -5,6 +5,7 @@ type: software
 version: 0.1.0
 date-released: 2026-12-20
 license: MIT
+doi: 10.5281/zenodo.25443154
 repository-code: "https://github.com/shoumyac/Viewpoint-Attrition"
 abstract: >-
   A controlled study of which viewpoints survive from retrieved evidence into

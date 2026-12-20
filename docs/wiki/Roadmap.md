@@ -38,6 +38,6 @@ What would make the study stronger, in rough order of value for effort. None of 
 ## 7. Documentation
 
 - Publish the wiki when the repository is public. See [docs/README.md](https://github.com/shoumyac/Viewpoint-Attrition/blob/main/docs/README.md).
-- Archive a release with a DOI when the repository is public.
+- Done: v0.1.0 is archived on Zenodo (DOI for all versions 10.5281/zenodo.25443154). Publish v0.2.0 once the human labels are in.
 
 Suggestions are welcome. See [CONTRIBUTING.md](https://github.com/shoumyac/Viewpoint-Attrition/blob/main/CONTRIBUTING.md).

@@ -4,6 +4,7 @@
 
 **Perspective attrition from evidence to answer in Bangla and English retrieval-augmented generation**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443154.svg)](https://doi.org/10.5281/zenodo.25443154)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Status: draft analysis](https://img.shields.io/badge/status-draft%20analysis-orange.svg)
 ![Peer review: not yet](https://img.shields.io/badge/peer%20review-not%20yet-lightgrey.svg)
@@ -131,14 +132,15 @@ This is a draft analysis, not a peer-reviewed paper. Read these before citing an
 
 ## Citation
 
-If you use this work, please cite it as below. A machine-readable version is in [CITATION.cff](CITATION.cff).
+If you use this work, please cite it as below. A machine-readable version is in [CITATION.cff](CITATION.cff). Release v0.1.0 is archived on Zenodo. The DOI [10.5281/zenodo.25443154](https://doi.org/10.5281/zenodo.25443154) covers all versions and always resolves to the latest one. The DOI of v0.1.0 itself is [10.5281/zenodo.25443155](https://doi.org/10.5281/zenodo.25443155).
 
 ```bibtex
 @misc{chowdhury2026viewpoint,
   title        = {Where Do Viewpoints Die? Perspective Attrition from Evidence to Answer in Bangla and English RAG},
   author       = {Chowdhury, Shoumya and Das, Anmita},
   year         = {2026},
-  howpublished = {GitHub repository},
+  howpublished = {Software, archived on Zenodo},
+  doi          = {10.5281/zenodo.25443154},
   url          = {https://github.com/shoumyac/Viewpoint-Attrition},
   note         = {Draft analysis, not peer reviewed}
 }

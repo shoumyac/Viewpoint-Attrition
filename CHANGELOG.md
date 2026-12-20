@@ -4,11 +4,12 @@ All notable changes to this repository are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+- Zenodo DOI added to the README badge, the BibTeX entry and `CITATION.cff`.
 - Human labels on the 150-item workbook, judge-human kappa and the Rogan-Gladen corrected gaps, once the labels are in.
 
 ## [0.1.0] - 2026-12-20
 
-First repository release of the study as run on 20 December 2026.
+First repository release of the study as run on 20 December 2026. Archived on Zenodo: DOI of this version 10.5281/zenodo.25443155, DOI for all versions 10.5281/zenodo.25443154.
 
 ### Added
 
