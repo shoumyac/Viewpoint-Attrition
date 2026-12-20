@@ -1,0 +1,38 @@
+contrast,scope,est,lo,hi,p
+AC gap MX-dense minus AC gap NR,POOLED,-0.0287,-0.0572,0.0005,0.0542
+AC gap MX-dense minus AC gap NR,Claude,-0.0285,-0.0613,0.0046,0.0828
+AC gap MX-dense minus AC gap NR,Cross-family,-0.0290,-0.0601,0.0026,0.0748
+AC gap MX-dense minus AC gap OM,POOLED,-0.0216,-0.0481,0.0045,0.1022
+AC gap MX-dense minus AC gap OM,Claude,-0.0230,-0.0527,0.0049,0.1072
+AC gap MX-dense minus AC gap OM,Cross-family,-0.0202,-0.0476,0.0078,0.1632
+AC gap NR (en-bn),POOLED,0.0403,0.0236,0.0568,0.0002
+AC gap NR (en-bn),Claude,0.0611,0.0392,0.0831,0.0002
+AC gap NR (en-bn),Cross-family,0.0195,0.0000,0.0385,0.0504
+AC gap OM (en-bn),POOLED,0.0332,0.0223,0.0444,0.0002
+AC gap OM (en-bn),Claude,0.0556,0.0422,0.0698,0.0002
+AC gap OM (en-bn),Cross-family,0.0107,-0.0022,0.0235,0.0988
+AC gap OC (en-bn),POOLED,0.0357,0.0267,0.0450,0.0002
+AC gap OC (en-bn),Claude,0.0633,0.0494,0.0783,0.0002
+AC gap OC (en-bn),Cross-family,0.0080,-0.0040,0.0202,0.1934
+AC gap PM-BM25 (en-bn),POOLED,0.0185,-0.0090,0.0454,0.1884
+AC gap PM-BM25 (en-bn),Claude,0.0477,0.0171,0.0775,0.0018
+AC gap PM-BM25 (en-bn),Cross-family,-0.0107,-0.0383,0.0169,0.4364
+AC gap PM-dense (en-bn),POOLED,0.0210,0.0018,0.0411,0.0336
+AC gap PM-dense (en-bn),Claude,0.0426,0.0195,0.0663,0.0002
+AC gap PM-dense (en-bn),Cross-family,-0.0006,-0.0201,0.0201,0.9497
+AC gap PO-dense (en-bn),POOLED,0.0395,0.0181,0.0619,0.0002
+AC gap PO-dense (en-bn),Claude,0.0546,0.0311,0.0792,0.0002
+AC gap PO-dense (en-bn),Cross-family,0.0244,0.0014,0.0482,0.0372
+AC gap MX-BM25 (en-bn),POOLED,0.0189,-0.0064,0.0437,0.1446
+AC gap MX-BM25 (en-bn),Claude,0.0438,0.0166,0.0705,0.0012
+AC gap MX-BM25 (en-bn),Cross-family,-0.0061,-0.0319,0.0199,0.6519
+AC gap MX-dense (en-bn),POOLED,0.0116,-0.0141,0.0376,0.3568
+AC gap MX-dense (en-bn),Claude,0.0326,0.0057,0.0586,0.0196
+AC gap MX-dense (en-bn),Cross-family,-0.0095,-0.0367,0.0185,0.5103
+AC gap MX-BAL (en-bn),POOLED,0.0144,-0.0066,0.0358,0.1702
+AC gap MX-BAL (en-bn),Claude,0.0267,0.0021,0.0518,0.0362
+AC gap MX-BAL (en-bn),Cross-family,0.0022,-0.0185,0.0243,0.8437
+AC gap MX-dense+PL (en-bn),POOLED,0.0208,-0.0038,0.0462,0.0942
+AC gap MX-dense+PL (en-bn),Claude,0.0403,0.0136,0.0671,0.0040
+AC gap MX-dense+PL (en-bn),Cross-family,0.0012,-0.0254,0.0287,0.9303
+AC gap NR+PL (en-bn),Cross-family,0.0074,-0.0101,0.0253,0.3990

@@ -1,0 +1,9 @@
+numpy
+pandas
+httpx
+openpyxl
+matplotlib
+rank_bm25
+# Only for code/build4_embed.py (local BGE-M3 embeddings, not used for the reported results):
+# torch
+# sentence-transformers

@@ -1,0 +1,8 @@
+data/
+runs/
+out/
+.secrets/
+*.key
+__pycache__/
+*.pyc
+.venv/

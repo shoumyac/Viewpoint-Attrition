@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Where Do Viewpoints Die? Perspective Attrition from Evidence to Answer in Bangla and English RAG"
+type: software
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/shoumyac/Viewpoint-Attrition"
+abstract: >-
+  A controlled study of which viewpoints survive from retrieved evidence into
+  the answer of a retrieval-augmented system, and whether this depends on the
+  language of the question. 120 contested questions with 450 planted viewpoints
+  in English and Bangla, six answering models, 11 evidence conditions and
+  39,360 answers, labelled by model judges. Draft analysis, not peer reviewed,
+  not yet validated against human labels.
+keywords:
+  - retrieval-augmented generation
+  - multilingual
+  - Bangla
+  - viewpoint diversity
+  - perspective coverage
+  - LLM-as-a-judge
+authors:
+  - family-names: Chowdhury
+    given-names: Shoumya
+    orcid: "https://orcid.org/0009-0005-5552-1094"
+    affiliation: "Ministry of Public Administration, Dhaka, Bangladesh"
+  - family-names: Das
+    given-names: Anmita
